@@ -1,0 +1,451 @@
+<!--
+  EXHIBITION SCHEDULE x10e  |  landerartcenter.com/exhibition-schedule
+  December 1, 2026: the six 2027 cards after Show It Off show their card art now
+  instead of date walls. The art was made and uploaded December 1 for x12 (Aldous:
+  "this works for now until we make posters and pages for them all") but only x12
+  carried it, so the live page kept the date walls. These six card blocks are copied
+  from x12 unchanged, which also carries the corrected Of Wax and Wool names (Paula
+  McCormick, encaustic; Lynda German, wool felting; Aldous, November 30).
+
+  Previous revision, x10d:
+  December 1, 2026: the Wyoming Threads card shows poster D5 in place of draft D1,
+  matching the show page (Start here, Wyoming Threads web handoff). Same size and
+  ratio, so --ar stays 0.647. Nothing else changed from x10c.
+
+  Previous revision, x10c:
+  November 29, 2026: the whole 2027 season is on the page. Six cards join Upcoming
+  after Show It Off, in date order: Student Art Show, 2027 Members Show, Red Desert
+  Audubon, the Guns, Boots & Brands preview, Of Wax and Wool, and Art in the
+  Afternoon 2027. None has a poster yet, so each shows a DATE WALL (its dates set
+  large on a pastel of its state colour, aria-hidden because the card's date line
+  says the same). When a poster lands, swap the ls-datewall div for an ls-fig
+  figure like the Show It Off card's. Dates from Laura's "LAC 2027 Calendar of
+  Exhibitions" (LK 10/24/26); card copy as written for x11 on November 28.
+  FEATURED EXHIBITION, Shane's ruling of November 29, 2026: the feature's section
+  head reads "Featured exhibition" all year and its kicker carries the show's dates,
+  so the head is true before and after opening day and each show needs ONE edit,
+  the day after the show before it closes. No opening-day flip. (Before this, the
+  kicker read "Opens November 5" from November 5 to November 28.) The dates moved
+  out of the ls-when line, which now carries the reception only.
+  Shane, November 29, 2026: the Art in the Afternoon (December 6) card STAYS up until
+  the December 20 rollover, as a courtesy to visitors looking up vendors and booths.
+  Every 2027 show gets its own page in time; until then its card is not a link.
+  Of Wax and Wool is Shane's working title, shown with the artists' names for now
+  (his ruling, November 29, 2026). CONFIRM the title with Laura and the artists.
+  Upcoming holds nine cards: three rows of three on desktop.
+  NEXT CHANGE: the December 20 rollover. The 2027 file is built from THIS file and
+  waits in the project; any change made here before then goes into it too.
+
+  Previous revision, x10b:
+  November 29, 2026: Show It Off (February 25 to April 10, 2027) joins Upcoming as the
+  third card, after Wyoming Threads, linked to its new page /show-it-off. Built from
+  the Show It Off web handoff (Drive, EXHIBITIONS > 2027 > Show It Off). Its poster is
+  show-it-off-2027-poster.jpg, 1600x2473, ar 0.647, from the Asset Library CDN, and it
+  hangs on the wall like the other cards. With three cards the grid is three columns
+  again on desktop (two at 1000px and under, one at 560px and under).
+  OPEN CALL: the card's call line ("Entries due ...") is its own paragraph, marked in a
+  comment. It comes off after the February 11 deadline, on Shane's dated update only.
+  The card has no second "Open call" label: this card markup carries one kicker, and
+  the handoff says to skip the label in that case.
+  x11 (the 2027 rollover, not yet live) still carries an older, unlinked Show It Off
+  card with a date wall and an expected address of /2027showitoff. Bring this card
+  into x11 before x11 is pasted, or the rollover will undo it.
+
+  Previous revision, x10:
+  November 28, 2026: Wyoming Threads (January 14 to February 13, 2027) joins
+  Upcoming as the second card, linked to its new page /2027wyomingthreads. Its
+  poster is wyoming-threads-poster.jpg, 1600x2473, ar 0.647, from the Asset
+  Library CDN, and it hangs on the wall like the other cards.
+  With two cards the grid is two columns again, so the ls-solo class is off the
+  grid (its CSS stays for the next lone-card season). The feature kicker now
+  reads "Now showing"; Life Illustrated opened November 5 and x9 had left the
+  kicker at "Opens November 5".
+  The glance counts (7 exhibitions, Feb 2026 to January 2027) are unchanged;
+  whether Wyoming Threads counts toward the 2026 season is Aldous's call.
+  NEXT CHANGEOVER after December 19: Life Illustrated moves to Earlier this year.
+  After Art in the Afternoon on December 6, its card leaves Upcoming; restore
+  ls-solo on the grid if Wyoming Threads is then the only card.
+
+  Previous revision, x9:
+  October 28, 2026 changeover, after the GBB dinner on October 23: Life
+  Illustrated is now the featured show (poster life-illustrated-poster.jpg,
+  1200x1795, ar 0.669), with the kicker "Opens November 5" until it opens. GBB
+  moved to Earlier this year, and the upcoming grid holds only the Art in the
+  Afternoon card. ON NOVEMBER 5: change the feature kicker to "Now showing".
+  NEXT CHANGEOVER after December 19: Life Illustrated moves to Earlier this year.
+
+  Previous revision, x8:
+  October 17, 2026 changeover, after Red Desert Audubon closed October 10:
+  Guns, Boots & Brands is now the featured show (its 11x17 Kiwanis poster,
+  gbb-poster-2026.jpg, 1035x1600, ar 0.647), Red Desert Audubon moved to Earlier
+  this year, and the upcoming grid dropped to two cards (Life Illustrated, then
+  Art in the Afternoon), so it is now two columns.
+  NEXT CHANGEOVER, after the GBB dinner on October 23: Life Illustrated becomes the
+  feature (poster life-illustrated-poster.jpg, 1200x1795, ar 0.669, page
+  /2026lifeillustrated), GBB moves to Earlier this year, and the grid drops to
+  the one Art in the Afternoon card.
+
+  Previous revision, x7:
+  October 7, 2026, later the same day: the Art in the Afternoon card now links to
+  /art-in-the-afternoon with a Details line. All three upcoming cards are now links.
+
+  Previous revision, x6:
+  October 7, 2026: the Life Illustrated card is now a link to its own show page,
+  /2026lifeillustrated, and carries the Details line like the GBB card. No other
+  change from x5.
+
+  Previous revision, x5:
+  October 3, 2026: the November show is retitled Life Illustrated (it was listed as
+  Illustrated Life) and its card now carries the poster Susan Streater supplied,
+  converted from her lighthorse.tiff to life-illustrated-poster.jpg, 1200x1795.
+
+  UPCOMING CARD IMAGES SIT ON A WALL. That poster is portrait (ar 0.669) while the
+  other two cards are landscape, and an aspect-honest frame per card would have left
+  about 300px of empty cream inside the shorter cards at desktop. So each card image
+  now hangs centred on a fixed-height cream-3 wall, at its own true ratio, sized to
+  fit inside the wall. Nothing crops: the img box keeps the source ratio because its
+  width and height are both auto. The max-width and max-height below fit the image
+  INSIDE the wall; they are not the banned max-height-plus-cover pattern, which caps
+  a box while object-fit:cover eats the difference. Do not add object-fit:cover or a
+  fixed height to the img. Any ratio of poster can drop into any card unchanged.
+
+  Previous revision, September 8, 2026: Members Show closed and moved to Earlier this
+  year, Red Desert Audubon featured, GBB card linked to the new /2026gbb page.
+
+  PASTE INSTRUCTIONS: one Code Block, full block paste (Ctrl or Cmd A), section
+  background #FFFEEA. SEO title field: Exhibition Schedule (page name only).
+
+  This revision also adds the embed ROOT to the animation defense, per the
+  September 8 ruling: a theme class landing on the embed div itself hides the
+  whole page while every inner element still reports computed opacity 1. Every
+  embed gets the root added on next touch; this was the schedule's next touch.
+
+  As of x10 the upcoming grid holds two cards (Art in the Afternoon, Wyoming
+  Threads). The ls-solo layout from x9 is kept in the CSS for a lone card.
+
+  ANNUAL EDIT slots are numbered 1 to 5 in the body, plus the closure note.
+-->
+<style>
+  .fluid-engine .fe-block:has(#lac-sched){grid-column:2/-2 !important;grid-row:1/-1 !important;}
+  .fe-block:has(#lac-sched) .sqs-block-content{height:auto !important;}
+  #lac-sched{
+    --ink:#1A1A1A;--ink-warm:#3A3833;--muted:#6B6660;
+    --red:#BE1E2E;--red-deep:#8E1622;--teal:#236B62;--teal-deep:#173F3A;
+    --cream:#FBF8F1;--cream-3:#FCF3D4;--line:rgba(26,26,26,.14);
+    --s-now:#BE1E2E;--s-upcoming:#ECB14B;--s-preview:#A2C293;--s-event:#D66637;
+    --p-gold:#F6D99E;--p-terra:#EFC4A6;
+    --poster-ar:0.669;
+    font-family:"Lato",-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink-warm);
+    max-width:1120px;margin:0 auto;padding:10px 0 20px;line-height:1.6;}
+  #lac-sched *{box-sizing:border-box;}
+  #lac-sched,#lac-sched h1,#lac-sched h2,#lac-sched h3,#lac-sched p,#lac-sched span,#lac-sched li,#lac-sched b,#lac-sched em,#lac-sched a,#lac-sched dl,#lac-sched dt,#lac-sched dd,#lac-sched figure,#lac-sched figcaption,#lac-sched img,#lac-sched [class*="lide"],#lac-sched [class*="ade"]{opacity:1 !important;transform:none !important;visibility:visible !important;animation:none !important;filter:none !important;}
+  #lac-sched h1,#lac-sched h2,#lac-sched h3,#lac-sched .ls-title{font-family:"livory",Georgia,serif;font-weight:700;}
+  #lac-sched a{color:inherit;text-decoration:none;}
+  #lac-sched img{display:block;max-width:100%;}
+
+  #lac-sched .ls-eyebrow{display:block;font-size:13px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--teal);margin:0 0 14px;}
+  #lac-sched .ls-h1{display:block;font-size:clamp(38px,6vw,72px);line-height:1.04;margin:0;letter-spacing:-.01em;color:var(--red);}
+  #lac-sched .ls-h1 em{font-style:italic;font-weight:400;}
+
+  /* header: copy left, the season at a glance right, so the block uses its width */
+  #lac-sched .ls-head{display:grid;grid-template-columns:1.25fr .75fr;gap:44px;align-items:end;margin-top:8px;}
+  #lac-sched .ls-intro{display:block;font-size:clamp(17px,2vw,20px);color:var(--ink-warm);max-width:46ch;margin:20px 0 0;-webkit-text-fill-color:currentColor;}
+  #lac-sched .ls-glance{border-top:2px solid var(--line);padding-top:16px;}
+  #lac-sched .ls-glance dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:14px;}
+  #lac-sched .ls-glance dt{font-family:"livory",Georgia,serif;font-weight:700;font-size:20px;color:var(--red);line-height:1;-webkit-text-fill-color:var(--red);}
+  #lac-sched .ls-glance dd{margin:0;color:var(--muted);align-self:center;-webkit-text-fill-color:currentColor;}
+
+  #lac-sched .ls-sechead{margin:56px 0 18px;padding-bottom:8px;border-bottom:2px solid var(--line);}
+  #lac-sched .ls-sechead h2{font-size:clamp(24px,3vw,32px);margin:0;color:var(--red);-webkit-text-fill-color:var(--red);}
+
+  #lac-sched .ls-kick{display:block;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin:0 0 5px;-webkit-text-fill-color:var(--teal);}
+
+  /* FEATURED, portrait-first */
+  #lac-sched .ls-feature{display:grid;grid-template-columns:.6fr 1fr;gap:40px;align-items:center;
+    background:var(--cream);border:1px solid var(--line);border-top:4px solid var(--s-now);padding:30px 34px;}
+  #lac-sched .ls-poster{width:100%;aspect-ratio:var(--poster-ar);overflow:hidden;box-shadow:0 2px 14px rgba(26,26,26,.18);}
+  #lac-sched .ls-poster img{width:100%;height:100%;object-fit:cover;}
+  #lac-sched .ls-feature h3{font-size:clamp(26px,3.2vw,36px);color:var(--ink);margin:4px 0 2px;line-height:1.1;-webkit-text-fill-color:var(--ink);}
+  #lac-sched .ls-sub{display:block;font-family:"livory",Georgia,serif;font-style:italic;font-weight:700;font-size:20px;color:var(--teal);margin:0 0 10px;-webkit-text-fill-color:var(--teal);}
+  #lac-sched .ls-when{display:block;font-size:14px;color:var(--muted);margin:0 0 12px;-webkit-text-fill-color:currentColor;}
+  #lac-sched .ls-feature p{font-size:16px;max-width:52ch;margin:0 0 18px;-webkit-text-fill-color:currentColor;}
+  #lac-sched .ls-btn{display:inline-block;padding:12px 24px;background:var(--teal);color:#fff;-webkit-text-fill-color:#fff;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;}
+  #lac-sched .ls-btn:hover{background:var(--teal-deep);}
+
+  /* UPCOMING GRID, aspect-honest frames, bottoms aligned */
+  #lac-sched .ls-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch;}
+  #lac-sched .ls-card{display:flex;flex-direction:column;height:100%;background:var(--cream);border:1px solid var(--line);overflow:hidden;}
+  /* the wall: fixed height per breakpoint, image centred at its own ratio (see header) */
+  #lac-sched .ls-card .ls-fig{margin:0;width:100%;height:var(--wallh,340px);padding:18px;background:var(--cream-3);
+    display:flex;align-items:center;justify-content:center;overflow:hidden;}
+  #lac-sched .ls-card .ls-fig img{width:auto;height:auto;max-width:100%;max-height:100%;min-width:0;min-height:0;
+    box-shadow:0 1px 8px rgba(26,26,26,.18);}
+  #lac-sched .ls-card .ls-body{flex:1 0 auto;padding:13px 15px 15px;border-top:4px solid var(--bar);}
+  #lac-sched .ls-title{display:block;font-size:16.5px;color:var(--ink);line-height:1.2;-webkit-text-fill-color:var(--ink);}
+  #lac-sched .ls-dates{display:block;font-size:12.5px;color:var(--muted);margin:5px 0 6px;-webkit-text-fill-color:currentColor;}
+  #lac-sched .ls-card p{font-size:13px;margin:0;line-height:1.45;-webkit-text-fill-color:currentColor;}
+  #lac-sched a.ls-card:hover{border-color:rgba(26,26,26,.3);}
+  #lac-sched .ls-more{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--teal);margin-top:9px;-webkit-text-fill-color:var(--teal);}
+
+  /* DATE WALL, added x10c (written for x11): a card with no poster yet shows its dates
+     set large on a pastel of its state colour, the same height as a poster wall, so a
+     row of cards stays even. The dates repeat the card's own date line, so the wall is
+     aria-hidden. Ink on every pastel clears AA (DESIGN.md table). */
+  #lac-sched .ls-card .ls-datewall{background:var(--wall,var(--cream-3));flex-direction:column;gap:2px;}
+  #lac-sched .ls-dw-d{display:block;font-family:"livory",Georgia,serif;font-weight:700;font-size:clamp(30px,3vw,40px);line-height:1.05;color:var(--ink);-webkit-text-fill-color:var(--ink);}
+  #lac-sched .ls-dw-to{display:block;font-family:"livory",Georgia,serif;font-style:italic;font-weight:700;font-size:18px;color:var(--ink);-webkit-text-fill-color:var(--ink);margin:2px 0;}
+
+  /* SOLO: one upcoming card, laid out side by side so the row uses the whole width.
+     Added x9 for the single Art in the Afternoon card. Remove the ls-solo class from
+     the grid when the season has two or more upcoming cards again. */
+  #lac-sched .ls-grid.ls-solo{grid-template-columns:1fr;}
+  #lac-sched .ls-solo .ls-card{display:grid;grid-template-columns:.9fr 1.1fr;}
+  #lac-sched .ls-solo .ls-card .ls-fig{height:var(--wallh,300px);}
+  #lac-sched .ls-solo .ls-card .ls-body{border-top:0;border-left:4px solid var(--bar);padding:22px 26px;align-self:stretch;display:flex;flex-direction:column;justify-content:center;}
+  #lac-sched .ls-solo .ls-title{font-size:22px;}
+  #lac-sched .ls-solo .ls-dates{font-size:14px;}
+  #lac-sched .ls-solo .ls-card p{font-size:15px;}
+
+  /* EARLIER THIS YEAR: list left, archive right */
+  #lac-sched .ls-past{display:grid;grid-template-columns:1.35fr .65fr;gap:44px;align-items:start;}
+  #lac-sched .ls-row{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line);}
+  #lac-sched .ls-row:first-child{border-top:1px solid var(--line);}
+  #lac-sched .ls-row .ls-rd{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);-webkit-text-fill-color:currentColor;}
+  #lac-sched .ls-row .ls-rt{font-family:"livory",Georgia,serif;font-weight:700;font-size:17px;color:var(--ink);-webkit-text-fill-color:var(--ink);}
+  #lac-sched .ls-row .ls-rs{font-size:13.5px;color:var(--muted);-webkit-text-fill-color:currentColor;}
+  #lac-sched a.ls-row:hover .ls-rt{color:var(--teal);-webkit-text-fill-color:var(--teal);}
+  #lac-sched .ls-archive{background:var(--cream-3);padding:22px 24px;}
+  #lac-sched .ls-archive h3{font-size:20px;margin:0 0 8px;color:var(--ink);-webkit-text-fill-color:var(--ink);}
+  #lac-sched .ls-archive p{font-size:14.5px;margin:0 0 14px;-webkit-text-fill-color:currentColor;}
+
+  #lac-sched .ls-closure{margin:44px 0 0;padding-top:20px;border-top:1px solid var(--line);font-size:14.5px;color:var(--muted);-webkit-text-fill-color:currentColor;}
+
+  @media(max-width:1000px){
+    #lac-sched .ls-grid{grid-template-columns:repeat(2,1fr);}
+  }
+  @media(max-width:800px){
+    #lac-sched .ls-head{grid-template-columns:1fr;gap:22px;align-items:start;}
+    #lac-sched .ls-feature{grid-template-columns:1fr;gap:22px;padding:22px 20px;}
+    #lac-sched .ls-poster{max-width:340px;margin:0 auto;}
+    #lac-sched .ls-past{grid-template-columns:1fr;gap:26px;}
+    #lac-sched .ls-row{grid-template-columns:1fr;gap:2px;}
+  }
+  @media(max-width:560px){
+    #lac-sched .ls-grid{grid-template-columns:1fr;}
+    #lac-sched .ls-card .ls-fig.ls-datewall{height:200px;}
+    #lac-sched .ls-solo .ls-card{display:flex;flex-direction:column;}
+    #lac-sched .ls-solo .ls-card .ls-body{border-left:0;border-top:4px solid var(--bar);}
+    #lac-sched .ls-card .ls-fig{height:auto;}
+  }
+  /* contact routing, added Aug 2. Muted on the ivory floor only; a tinted field steps up to ink.
+     The original -8px tuck was measured September 8 COLLIDING with the glance's address
+     line by 8px at four of five widths, on the live page, undetected since Aug 2. The
+     margin is now positive on purpose; do not restore the tuck. */
+  #lac-sched .ls-route{display:block;font-size:14px;color:var(--muted);max-width:70ch;margin:14px 0 18px;-webkit-text-fill-color:currentColor;}
+  #lac-sched .ls-route a{color:var(--teal);-webkit-text-fill-color:var(--teal);}
+</style>
+<div id="lac-sched">
+
+  <span class="ls-eyebrow">Exhibitions</span>
+  <!-- ANNUAL EDIT 1: the season year in the H1 -->
+  <h1 class="ls-h1">The 2026 <em>Season</em></h1>
+
+  <div class="ls-head">
+    <p class="ls-intro">A full year of exhibitions, from wildlife and photography to the work of our members and the wider community.</p>
+    <!-- ANNUAL EDIT 2: the counts and the span -->
+    <div class="ls-glance">
+      <dl>
+        <dt>7</dt><dd>exhibitions</dd>
+        <dt>1</dt><dd>community event</dd>
+        <dt>Feb</dt><dd>2026 to January 2027</dd>
+      </dl>
+      <p style="margin:14px 0 0;font-size:14px;color:var(--muted);-webkit-text-fill-color:currentColor;">258 Main Street, Lander. Free to walk into.</p>
+    </div>
+  </div>
+
+  <span class="ls-route">Questions about a show on the schedule go to <a href="mailto:exhibition@landerartcenter.com">exhibition@landerartcenter.com</a>. Ideas for a new one go to <a href="mailto:director@landerartcenter.com">director@landerartcenter.com</a>. Need an accommodation to see a show? Just ask, and there is no cost. <a href="/accessibility">How to ask</a>.</span>
+
+  <!-- FEATURED EXHIBITION: this head stays all year (Shane, November 29, 2026). -->
+  <div class="ls-sechead"><h2>Featured exhibition</h2></div>
+
+  <!-- ANNUAL EDIT 3: the featured show. Set --poster-ar to the new poster's width divided by height. -->
+  <div class="ls-feature">
+    <!-- SWAP IMAGE: featured poster. Life Illustrated, supplied by Susan Streater, 1200x1795, ar 0.669. -->
+    <div class="ls-poster"><img src="https://images.squarespace-cdn.com/content/63acbc9ef70dec4886376e42/09224a42-e1df-428a-aefd-01ae10fc2a90/life-illustrated-poster.jpg?content-type=image%2Fjpeg" alt="Poster for Life Illustrated: a white line drawing of a horse's head and flowing mane on a black ground" loading="lazy"></div>
+    <div>
+      <!-- The kicker is the show's dates, so it stays true before and after opening day. -->
+      <span class="ls-kick">November 5 to December 19, 2026</span>
+      <h3>Life Illustrated</h3>
+      <span class="ls-sub">Aubrey Streater and Susan Streater</span>
+      <span class="ls-when">Opening reception Thursday, November 5, 6 to 8 p.m.</span>
+      <p>Cartoons, illustrations, paintings, and prints by Aubrey Streater and his daughter, Susan Streater, made across more than 90 years.</p>
+      <a class="ls-btn" href="/2026lifeillustrated">View exhibition</a>
+    </div>
+  </div>
+
+  <div class="ls-sechead"><h2>Upcoming</h2></div>
+
+  <!-- ANNUAL EDIT 4: the upcoming cards. Images hang on the wall at their own ratio, so any poster drops in without CSS changes; record its width divided by height in --ar for reference. --bar is the state color. A card with no poster yet uses a date wall (see header). -->
+  <div class="ls-grid">
+
+    <!-- Linked October 7, 2026 to /art-in-the-afternoon, the standing event page (main nav URL).
+         Stays up after December 6 until the December 20 rollover (Shane, November 29, 2026). -->
+    <a class="ls-card ls-linked" href="/art-in-the-afternoon" style="--bar:var(--s-event)">
+      <figure class="ls-fig" style="--ar:1.097"><img src="https://static1.squarespace.com/static/63acbc9ef70dec4886376e42/t/6a52de463368543575778120/1783815751927/art-in-the-afternoon-card.jpg" alt="Card for Art in the Afternoon at the Lander Community Center" loading="lazy"></figure>
+      <div class="ls-body">
+        <span class="ls-kick">Event</span>
+        <span class="ls-title">Art in the Afternoon</span>
+        <span class="ls-dates">December 6, 2026</span>
+        <p>An afternoon of art and community.</p>
+        <span class="ls-more">Details</span>
+      </div>
+    </a>
+
+    <!-- Added November 28, 2026. Linked to the show page /2027wyomingthreads. -->
+    <a class="ls-card ls-linked" href="/2027wyomingthreads" style="--bar:var(--s-upcoming)">
+      <!-- SWAP IMAGE: Wyoming Threads poster D5, 1600x2473, ar 0.647 (December 1, 2026). -->
+      <figure class="ls-fig" style="--ar:0.647"><img src="https://images.squarespace-cdn.com/content/63acbc9ef70dec4886376e42/25f52158-c773-4915-8424-6c031ce2b8fc/wyoming-threads-poster-D5.jpg?content-type=image%2Fjpeg" alt="Poster for Wyoming Threads, fiber art by Wyoming artists, showing three A Common Color quilts joined by one black line" loading="lazy"></figure>
+      <div class="ls-body">
+        <span class="ls-kick">Exhibition</span>
+        <span class="ls-title">Wyoming Threads</span>
+        <span class="ls-dates">January 14 to February 13, 2027</span>
+        <p>Art quilts by nine members of SAQA's Wyoming group. Opening reception Thursday, January 14, 6 to 8 PM.</p>
+        <span class="ls-more">Details</span>
+      </div>
+    </a>
+
+    <!-- Added November 29, 2026. Linked to the show page /show-it-off (the address on the
+         printed poster's QR code; it never changes). -->
+    <a class="ls-card ls-linked" href="/show-it-off" style="--bar:var(--s-upcoming)">
+      <!-- SWAP IMAGE: Show It Off poster, show-it-off-2027-poster.jpg, 1600x2473, ar 0.647. -->
+      <figure class="ls-fig" style="--ar:0.647"><img src="https://images.squarespace-cdn.com/content/63acbc9ef70dec4886376e42/6ef7eb0d-4370-417d-af9e-d641b4ae3d5d/show-it-off-2027-poster.jpg?content-type=image%2Fjpeg" alt="Poster for Show It Off, an open exhibition at the Lander Art Center, February 25 to April 10, 2027." loading="lazy"></figure>
+      <div class="ls-body">
+        <span class="ls-kick">Exhibition</span>
+        <span class="ls-title">Show It Off</span>
+        <span class="ls-dates">February 25 to April 10, 2027</span>
+        <p>An open exhibition for every artist, in every medium, at every stage.</p>
+        <!-- OPEN CALL: the call line. Remove this paragraph on Shane's dated update after February 11, 2027. -->
+        <p>Entries due Thursday, February 11. Open to all artists.</p>
+        <p>Opening reception Thursday, February 25, 6 to 8 PM.</p>
+        <span class="ls-more">Details</span>
+      </div>
+    </a>
+
+    <!-- Added November 29, 2026. NO PAGE YET: a card, not a link. LINK WHEN LIVE (expected /2027studentshow). SWAP the card art for the poster when one exists. -->
+    <div class="ls-card" style="--bar:var(--s-upcoming)">
+      <!-- SWAP IMAGE: student-art-show-2027-card.jpg, 678x450, ar 1.507. Asset Library CDN, uploaded December 1, 2026; repo copy in claude/sched-2027-card-art/. -->
+      <figure class="ls-fig" style="--ar:1.507"><img src="https://images.squarespace-cdn.com/content/63acbc9ef70dec4886376e42/45681767-ef39-48ba-a4ac-9af1f5b37ed4/student-art-show-2027-card.jpg?content-type=image%2Fjpeg" alt="Artists sketching at easels during a figure drawing session at the Lander Art Center." loading="lazy"></figure>
+      <div class="ls-body">
+        <span class="ls-kick">Exhibition</span>
+        <span class="ls-title">Student Art Show</span>
+        <span class="ls-dates">April 15 to May 1, 2027</span>
+        <p>Work by LAC students.</p>
+      </div>
+    </div>
+
+    <!-- Added November 29, 2026. NO PAGE YET. LINK WHEN LIVE (expected /2027membersshow). Laura's calendar: pack out Saturday, August 28, 12 to 4 PM. -->
+    <div class="ls-card" style="--bar:var(--s-upcoming)">
+      <!-- SWAP IMAGE: members-show-2027-card.jpg, 759x900, ar 0.843. Asset Library CDN, uploaded December 1, 2026; repo copy in claude/sched-2027-card-art/. -->
+      <figure class="ls-fig" style="--ar:0.843"><img src="https://images.squarespace-cdn.com/content/63acbc9ef70dec4886376e42/d97ebcf2-f920-46f1-80f7-81a33ec527a9/members-show-2027-card.jpg?content-type=image%2Fjpeg" alt="Handmade glazed mugs by an LAC member." loading="lazy"></figure>
+      <div class="ls-body">
+        <span class="ls-kick">Exhibition</span>
+        <span class="ls-title">2027 Members Show</span>
+        <span class="ls-dates">May 20 to August 28, 2027</span>
+        <p>Work by LAC members.</p>
+      </div>
+    </div>
+
+    <!-- Added November 29, 2026. NO PAGE YET. LINK WHEN LIVE (expected /2027rdawas). Laura's calendar: pack out Saturday, October 9, 12 to 4 PM. The overlap with the GBB preview (October 1 to 20) is real, confirmed by Shane November 28, 2026; both are featured that week (Shane, November 29). -->
+    <div class="ls-card" style="--bar:var(--s-upcoming)">
+      <!-- SWAP IMAGE: red-desert-audubon-2027-card.jpg, 750x629, ar 1.192. Asset Library CDN, uploaded December 1, 2026; repo copy in claude/sched-2027-card-art/. -->
+      <figure class="ls-fig" style="--ar:1.192"><img src="https://images.squarespace-cdn.com/content/63acbc9ef70dec4886376e42/81b09171-b32c-44bf-9029-8c7f5a3f827e/red-desert-audubon-2027-card.jpg?content-type=image%2Fjpeg" alt="Red Desert Audubon logo, an eagle in flight over desert buttes." loading="lazy"></figure>
+      <div class="ls-body">
+        <span class="ls-kick">Exhibition</span>
+        <span class="ls-title">Red Desert Audubon</span>
+        <span class="ls-dates">September 9 to October 9, 2027</span>
+        <p>Annual wildlife art show.</p>
+      </div>
+    </div>
+
+    <!-- Added November 29, 2026. NO PAGE YET. LINK WHEN LIVE (expected /2027gbb). Laura's calendar also lists a one-night preview on October 22; Shane, November 28, 2026: LAC no longer does a one-night invite, the preview is the weeks people come in and vote on the artwork that goes to the live auction. -->
+    <div class="ls-card" style="--bar:var(--s-event)">
+      <!-- SWAP IMAGE: gbb-2027-card.jpg, 454x440, ar 1.032. Asset Library CDN, uploaded December 1, 2026; repo copy in claude/sched-2027-card-art/. -->
+      <figure class="ls-fig" style="--ar:1.032"><img src="https://images.squarespace-cdn.com/content/63acbc9ef70dec4886376e42/848b9a6f-b846-4ddc-9117-1e985ea622a7/gbb-2027-card.jpg?content-type=image%2Fjpeg" alt="Guns, Boots and Brands of Lander logo, a Kiwanis event." loading="lazy"></figure>
+      <div class="ls-body">
+        <span class="ls-kick">Preview</span>
+        <span class="ls-title">Guns, Boots &amp; Brands</span>
+        <span class="ls-dates">October 1 to October 20, 2027</span>
+        <p>Come in and vote on the artwork that goes to the live auction at the Kiwanis youth fundraiser.</p>
+      </div>
+    </div>
+
+    <!-- Added November 29, 2026. Of Wax and Wool is Shane's WORKING TITLE: Laura's calendar lists the show as "German / McCormick". Shane, November 29: show the title with the artists' names for now. Names corrected December 1 (Aldous): Paula McCormick, encaustic; Lynda German, wool felting. CONFIRM the title with Laura and the artists. NO PAGE YET. LINK WHEN LIVE (expected /2027waxandwool). -->
+    <div class="ls-card" style="--bar:var(--s-upcoming)">
+      <!-- SWAP IMAGE: of-wax-and-wool-2027-card.jpg, 700x1367, ar 0.512. Asset Library CDN, uploaded December 1, 2026; repo copy in claude/sched-2027-card-art/. -->
+      <figure class="ls-fig" style="--ar:0.512"><img src="https://images.squarespace-cdn.com/content/63acbc9ef70dec4886376e42/d34d8f35-2033-41dd-b5a8-3e674d82228f/of-wax-and-wool-2027-card.jpg?content-type=image%2Fjpeg" alt="Encaustic feathers by Paula McCormick above a felted wool fox by Lynda German." loading="lazy"></figure>
+      <div class="ls-body">
+        <span class="ls-kick">Exhibition</span>
+        <span class="ls-title">Of Wax and Wool</span>
+        <span class="ls-dates">November 4 to December 18, 2027</span>
+        <p>Encaustics by Paula McCormick and wool felting by Lynda German.</p>
+      </div>
+    </div>
+
+    <!-- Added November 29, 2026. Art in the Afternoon, the standing event page (main nav URL). Sunday, December 5, 2027. Card art: the 2026 card redated to December 5, 2027 (December 1, 2026). It keeps the 2026 venue, Lander Community Center; CONFIRM the 2027 venue. -->
+    <a class="ls-card ls-linked" href="/art-in-the-afternoon" style="--bar:var(--s-event)">
+      <!-- SWAP IMAGE: aita-2027-card.jpg, 900x820, ar 1.098. Asset Library CDN, uploaded December 1, 2026; repo copy in claude/sched-2027-card-art/. -->
+      <figure class="ls-fig" style="--ar:1.098"><img src="https://images.squarespace-cdn.com/content/63acbc9ef70dec4886376e42/46156936-6dd9-4d3e-95a2-1b8f49e6aec8/aita-2027-card.jpg?content-type=image%2Fjpeg" alt="Art in the Afternoon, Sunday, December 5, 2027, at the Lander Community Center: original local art, live music, holiday shopping, food and drink." loading="lazy"></figure>
+      <div class="ls-body">
+        <span class="ls-kick">Event</span>
+        <span class="ls-title">Art in the Afternoon</span>
+        <span class="ls-dates">December 5, 2027</span>
+        <p>An afternoon of art and community.</p>
+        <span class="ls-more">Details</span>
+      </div>
+    </a>
+
+  </div>
+
+  <div class="ls-sechead"><h2>Earlier this year</h2></div>
+
+  <div class="ls-past">
+    <!-- ANNUAL EDIT 5: the finished shows. At rollover these move to the archive and the list resets. -->
+    <div>
+      <a class="ls-row" href="/2026gbb">
+        <span class="ls-rd">Oct 10 to Oct 23</span>
+        <span><span class="ls-rt">Guns, Boots &amp; Brands</span> <span class="ls-rs">Kiwanis youth fundraiser</span></span>
+      </a>
+      <a class="ls-row" href="/2026rdawas">
+        <span class="ls-rd">Sep 10 to Oct 10</span>
+        <span><span class="ls-rt">Red Desert Audubon</span> <span class="ls-rs">46th annual wildlife art show</span></span>
+      </a>
+      <a class="ls-row" href="/2026membersshow">
+        <span class="ls-rd">May 28 to Sep 5</span>
+        <span><span class="ls-rt">2026 Members Show</span> <span class="ls-rs">250 Years, 7 Generations</span></span>
+      </a>
+      <!-- NO PAGE YET: the Student Art Show row is not a link -->
+      <div class="ls-row">
+        <span class="ls-rd">Apr 23 to May 9</span>
+        <span><span class="ls-rt">Student Art Show</span> <span class="ls-rs">Work by LAC students</span></span>
+      </div>
+      <a class="ls-row" href="/2026taketwo">
+        <span class="ls-rd">Mar 12 to Apr 11</span>
+        <span><span class="ls-rt">Take 2</span> <span class="ls-rs">Photography show</span></span>
+      </a>
+      <a class="ls-row" href="/2026winterwellness">
+        <span class="ls-rd">Feb 5 to Mar 7</span>
+        <span><span class="ls-rt">Winter Wellness</span> <span class="ls-rs">Free community show</span></span>
+      </a>
+    </div>
+
+    <div class="ls-archive">
+      <h3>Past exhibitions</h3>
+      <p>Every show LAC has hung, going back through previous seasons.</p>
+      <a class="ls-btn" href="/exhibitions-archive">Browse the archive</a>
+    </div>
+  </div>
+
+  <!-- ANNUAL EDIT note: the closure dates below change with the season. -->
+  <p class="ls-closure">The gallery is closed December 20, 2026 to January 4, 2027 for the winter holiday.</p>
+
+</div>
